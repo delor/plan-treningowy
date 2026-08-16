@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Trzy zestawy treningowe dla 9-latka</title>
+  <title>Trzy wspólne zestawy treningowe dla 9-latka i rodzica</title>
   <style>
     :root {
       color-scheme: light;
@@ -66,11 +66,10 @@
     }
 
     th { background: var(--primary-light); }
-    th:last-child, td:last-child {
-      width: 30%;
-      text-align: right;
-      white-space: nowrap;
-    }
+    th:first-child, td:first-child { width: 46%; }
+    th:nth-child(2), td:nth-child(2),
+    th:nth-child(3), td:nth-child(3) { width: 27%; }
+    th:nth-child(n+2), td:nth-child(n+2) { text-align: left; }
 
     li + li { margin-top: 0.3rem; }
 
@@ -95,7 +94,8 @@
         padding: 24px 18px;
         border-radius: 0;
       }
-      th, td { padding: 8px; }
+      table { font-size: 0.9rem; }
+      th, td { padding: 7px 6px; }
     }
 
     @media print {
@@ -113,17 +113,19 @@
 </head>
 <body>
   <main>
-    <h1>Trzy zestawy treningowe dla 9-latka</h1>
+    <h1>Trzy wspólne zestawy treningowe dla 9-latka i rodzica</h1>
 
     <div class="intro">
       <strong>Schemat:</strong> A → dzień przerwy → B → dzień przerwy → C → dzień przerwy → powtórzenie.<br>
-      Każdy trening trwa około <strong>20–25 minut</strong>. Ćwiczenia należy wykonywać spokojnie, bez rywalizacji i ćwiczenia „do upadku”.
+      Każdy trening trwa około <strong>20–25 minut</strong>.<br><br>
+      Plan jest przeznaczony dla zdrowego 9-latka oraz początkującego, 41-letniego rodzica. Ćwiczycie razem, ale korzystacie z osobnych wartości w tabelach. Ćwiczenia wykonujcie spokojnie, bez rywalizacji i ćwiczenia „do upadku”.<br><br>
+      <strong>Intensywność rodzica:</strong> około <strong>4–6/10</strong> — oddech może przyspieszyć, ale nadal powinno dać się wypowiedzieć pełne zdanie. Jeśli nie, zwolnij, wybierz łatwiejszy wariant albo wydłuż przerwę.
     </div>
 
     <section>
       <h2>Zestaw A — podstawowa siła</h2>
       <h3>Rozgrzewka — 4–5 minut</h3>
-      <p>Każde ćwiczenie wykonuj przez 30–40 sekund:</p>
+      <p>Każde ćwiczenie wykonujcie przez 30–40 sekund:</p>
       <ul>
         <li><a href="cwiczenia/marsz-i-lekki-trucht.html">marsz lub trucht w miejscu</a>,</li>
         <li><a href="cwiczenia/pajacyki.html">pajacyki</a>,</li>
@@ -134,15 +136,15 @@
 
       <h3>Obwód — 2 rundy</h3>
       <table>
-        <thead><tr><th>Ćwiczenie</th><th>Liczba/czas</th></tr></thead>
+        <thead><tr><th>Ćwiczenie</th><th>Dziecko</th><th>Rodzic</th></tr></thead>
         <tbody>
-          <tr><td><a href="cwiczenia/przysiad-do-krzesla.html">Przysiady do krzesła</a></td><td>10–12</td></tr>
-          <tr><td><a href="cwiczenia/pompki-z-podparciem.html">Pompki przy ścianie lub stabilnym stole</a></td><td>6–10</td></tr>
-          <tr><td><a href="cwiczenia/most-biodrowy.html">Most biodrowy</a></td><td>10–12</td></tr>
-          <tr><td><a href="cwiczenia/pies-ptak.html">Pies–ptak na czworakach</a></td><td>6 na stronę</td></tr>
-          <tr><td><a href="cwiczenia/wspiecia-na-palce.html">Wspięcia na palce</a></td><td>12–15</td></tr>
-          <tr><td><a href="cwiczenia/martwy-robak.html">Martwy robak</a></td><td>6 na stronę</td></tr>
-          <tr><td><a href="cwiczenia/deska-na-przedramionach.html">Deska na przedramionach</a></td><td>10–20 s</td></tr>
+          <tr><td><a href="cwiczenia/przysiad-do-krzesla.html">Przysiady do krzesła</a></td><td>10–12</td><td>12–15</td></tr>
+          <tr><td><a href="cwiczenia/pompki-z-podparciem.html">Pompki przy ścianie lub stabilnym stole</a></td><td>6–10</td><td>8–12; wybierz wysokość pozwalającą zachować technikę</td></tr>
+          <tr><td><a href="cwiczenia/most-biodrowy.html">Most biodrowy</a></td><td>10–12</td><td>12–15</td></tr>
+          <tr><td><a href="cwiczenia/pies-ptak.html">Pies–ptak na czworakach</a></td><td>6 na stronę</td><td>8 na stronę</td></tr>
+          <tr><td><a href="cwiczenia/wspiecia-na-palce.html">Wspięcia na palce</a></td><td>12–15</td><td>15–20</td></tr>
+          <tr><td><a href="cwiczenia/martwy-robak.html">Martwy robak</a></td><td>6 na stronę</td><td>8 na stronę</td></tr>
+          <tr><td><a href="cwiczenia/deska-na-przedramionach.html">Deska na przedramionach</a></td><td>10–20 s</td><td>15–25 s; łatwiej: kolana na podłodze</td></tr>
         </tbody>
       </table>
     </section>
@@ -160,15 +162,15 @@
 
       <h3>Obwód — 2 rundy</h3>
       <table>
-        <thead><tr><th>Ćwiczenie</th><th>Liczba/czas</th></tr></thead>
+        <thead><tr><th>Ćwiczenie</th><th>Dziecko</th><th>Rodzic</th></tr></thead>
         <tbody>
-          <tr><td><a href="cwiczenia/wykroki-do-tylu.html">Wykroki do tyłu, płytki zakres</a></td><td>5–6 na nogę</td></tr>
-          <tr><td><a href="cwiczenia/pompki-na-kolanach.html">Pompki na kolanach lub przy stole</a></td><td>6–10</td></tr>
-          <tr><td><a href="cwiczenia/niedzwiedzi-chod.html">Niedźwiedzi chód</a></td><td>20–30 s</td></tr>
-          <tr><td><a href="cwiczenia/superman.html">Superman — krótkie uniesienie rąk i nóg</a></td><td>6–8</td></tr>
-          <tr><td><a href="cwiczenia/stanie-na-jednej-nodze.html">Stanie na jednej nodze</a></td><td>15–20 s na nogę</td></tr>
-          <tr><td><a href="cwiczenia/boczna-deska-na-kolanie.html">Boczna deska na kolanie</a></td><td>10–15 s na stronę</td></tr>
-          <tr><td><a href="cwiczenia/brzuszki-z-malym-uniesieniem.html">Powolne „brzuszki” z małym uniesieniem łopatek</a></td><td>6–10</td></tr>
+          <tr><td><a href="cwiczenia/wykroki-do-tylu.html">Wykroki do tyłu, płytki zakres</a></td><td>5–6 na nogę</td><td>6–8 na nogę; w razie potrzeby z podparciem</td></tr>
+          <tr><td><a href="cwiczenia/pompki-na-kolanach.html">Pompki na kolanach lub przy stole</a></td><td>6–10</td><td>8–12 przy stole lub na kolanach</td></tr>
+          <tr><td><a href="cwiczenia/niedzwiedzi-chod.html">Niedźwiedzi chód</a></td><td>20–30 s</td><td>20–30 s</td></tr>
+          <tr><td><a href="cwiczenia/superman.html">Superman — krótkie uniesienie rąk i nóg</a></td><td>6–8</td><td>8–10</td></tr>
+          <tr><td><a href="cwiczenia/stanie-na-jednej-nodze.html">Stanie na jednej nodze</a></td><td>15–20 s na nogę</td><td>20–30 s na nogę</td></tr>
+          <tr><td><a href="cwiczenia/boczna-deska-na-kolanie.html">Boczna deska na kolanie</a></td><td>10–15 s na stronę</td><td>15–20 s na stronę</td></tr>
+          <tr><td><a href="cwiczenia/brzuszki-z-malym-uniesieniem.html">Powolne „brzuszki” z małym uniesieniem łopatek</a></td><td>6–10</td><td>8–12</td></tr>
         </tbody>
       </table>
       <p><strong>Wskazówka:</strong> przy brzuszkach nie należy ciągnąć głowy rękami; szyja powinna pozostać swobodna.</p>
@@ -187,15 +189,15 @@
 
       <h3>Obwód — 2 rundy</h3>
       <table>
-        <thead><tr><th>Ćwiczenie</th><th>Liczba/czas</th></tr></thead>
+        <thead><tr><th>Ćwiczenie</th><th>Dziecko</th><th>Rodzic</th></tr></thead>
         <tbody>
-          <tr><td><a href="cwiczenia/pajacyki.html">Pajacyki lub pajacyki bez podskoku</a></td><td>20–30 s</td></tr>
-          <tr><td><a href="cwiczenia/przysiad-z-rekami-w-gore.html">Przysiad i wyciągnięcie rąk nad głowę</a></td><td>8–12</td></tr>
-          <tr><td><a href="cwiczenia/pompki-z-podparciem.html">Pompki przy niższym podparciu</a></td><td>6–10</td></tr>
-          <tr><td><a href="cwiczenia/krok-lyzwiarski.html">Krok łyżwiarski bez skakania</a></td><td>8 na stronę</td></tr>
-          <tr><td><a href="cwiczenia/chod-kraba.html">Chód kraba</a></td><td>15–20 s</td></tr>
-          <tr><td><a href="cwiczenia/wspinaczka-gorska.html">Wspinaczka górska wykonywana powoli</a></td><td>6–8 na nogę</td></tr>
-          <tr><td><a href="cwiczenia/deska-z-dotykaniem-barku.html">Deska z dotykaniem przeciwnego barku</a></td><td>5–6 na stronę</td></tr>
+          <tr><td><a href="cwiczenia/pajacyki.html">Pajacyki lub pajacyki bez podskoku</a></td><td>20–30 s</td><td>30–40 s; bez podskoku, jeśli trzeba</td></tr>
+          <tr><td><a href="cwiczenia/przysiad-z-rekami-w-gore.html">Przysiad i wyciągnięcie rąk nad głowę</a></td><td>8–12</td><td>12–15</td></tr>
+          <tr><td><a href="cwiczenia/pompki-z-podparciem.html">Pompki przy niższym podparciu</a></td><td>6–10</td><td>8–12; pozostań przy wyższym podparciu, jeśli technika słabnie</td></tr>
+          <tr><td><a href="cwiczenia/krok-lyzwiarski.html">Krok łyżwiarski bez skakania</a></td><td>8 na stronę</td><td>10 na stronę</td></tr>
+          <tr><td><a href="cwiczenia/chod-kraba.html">Chód kraba</a></td><td>15–20 s</td><td>20–30 s; łatwiej: krótsze odcinki</td></tr>
+          <tr><td><a href="cwiczenia/wspinaczka-gorska.html">Wspinaczka górska wykonywana powoli</a></td><td>6–8 na nogę</td><td>8–10 na nogę; dłonie mogą być na stole</td></tr>
+          <tr><td><a href="cwiczenia/deska-z-dotykaniem-barku.html">Deska z dotykaniem przeciwnego barku</a></td><td>5–6 na stronę</td><td>6–8 na stronę; łatwiej: kolana na podłodze</td></tr>
         </tbody>
       </table>
     </section>
@@ -205,20 +207,24 @@
       <ul>
         <li><strong>20–40 sekund</strong> przerwy między ćwiczeniami.</li>
         <li><strong>1–2 minuty</strong> przerwy między rundami.</li>
+        <li>Rodzic może wydłużyć przerwę do uspokojenia oddechu.</li>
+        <li>Oboje możecie wybrać łatwiejszy wariant ćwiczenia, aby zachować prawidłową technikę.</li>
         <li>Po treningu: 2–3 minuty <a href="cwiczenia/spokojny-marsz.html">spokojnego marszu</a>, <a href="cwiczenia/spokojne-oddychanie.html">oddychania</a> i <a href="cwiczenia/delikatne-rozciaganie.html">delikatnego rozciągania</a>.</li>
-        <li>Jeśli dwie rundy są początkowo za trudne, należy zacząć od jednej.</li>
+        <li>Jeśli 2 rundy są początkowo za trudne, zacznijcie od jednej.</li>
       </ul>
+      <p><strong>Ważne:</strong> przez pierwsze 2 tygodnie rodzic nie dodaje trzeciej rundy ani zewnętrznego obciążenia.</p>
     </section>
 
     <section>
       <h2>Progres po 2–3 tygodniach</h2>
-      <p>Należy wprowadzić tylko jedną zmianę naraz:</p>
+      <p>Wprowadźcie tylko jedną zmianę naraz:</p>
       <ul>
-        <li>dodać po 1–2 powtórzenia,</li>
-        <li>wydłużyć ćwiczenie o 5 sekund,</li>
-        <li>albo dodać trzecią rundę.</li>
+        <li>dodajcie po 1–2 powtórzenia,</li>
+        <li>wydłużcie ćwiczenie o 5 sekund,</li>
+        <li>albo dodajcie trzecią rundę.</li>
       </ul>
-      <p class="notice"><strong>Bezpieczeństwo:</strong> najważniejsza jest prawidłowa technika. Trening należy przerwać przy bólu, zawrotach głowy, nietypowej duszności lub złym samopoczuciu.</p>
+      <p>Trzecią rundę można dodać tylko wtedy, gdy 2 rundy wykonujecie swobodnie, z prawidłową techniką i umiarkowanym wysiłkiem. Najważniejsze są technika, umiarkowany wysiłek i dobra zabawa.</p>
+      <p class="notice"><strong>Bezpieczeństwo:</strong> trening należy przerwać przy bólu, zawrotach głowy, nietypowej duszności lub złym samopoczuciu.</p>
     </section>
   </main>
 </body>
