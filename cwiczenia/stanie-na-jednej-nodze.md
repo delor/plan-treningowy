@@ -19,4 +19,4 @@ Stanie na jednej nodze ćwiczy równowagę oraz kontrolę stóp, nóg i tułowia
 
 Trzymaj dłoń na ścianie przez cały czas albo pozostaw palce unoszonej stopy lekko oparte o podłogę.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

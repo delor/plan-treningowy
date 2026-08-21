@@ -19,4 +19,4 @@ Marsz i lekki trucht stopniowo rozgrzewają całe ciało i przygotowują je do �
 
 Pozostań przy spokojnym marszu bez przechodzenia do truchtu.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

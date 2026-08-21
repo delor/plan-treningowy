@@ -19,4 +19,4 @@ Deska z dotykaniem barku wzmacnia ramiona i tułów oraz ćwiczy kontrolę pozyc
 
 Oprzyj kolana na podłodze albo ustaw dłonie na ścianie i dotykaj przeciwnego barku bez kołysania tułowiem.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

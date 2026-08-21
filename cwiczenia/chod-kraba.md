@@ -19,4 +19,4 @@ Chód kraba wzmacnia ramiona, nogi i tułów oraz ćwiczy koordynację całego c
 
 Pozostań w miejscu i na zmianę lekko odrywaj jedną dłoń lub stopę albo wykonuj bardzo krótki odcinek.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

@@ -19,4 +19,4 @@ Brzuszki z małym uniesieniem wzmacniają mięśnie brzucha i uczą kontrolować
 
 Przesuwaj dłonie tylko odrobinę po udach i unoś łopatki na krótszą chwilę.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

@@ -19,4 +19,4 @@ Pies–ptak wzmacnia tułów i pomaga ćwiczyć równowagę oraz koordynację.
 
 Unoś osobno tylko jedną rękę albo jedną nogę, nie odrywając pozostałych punktów podparcia.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

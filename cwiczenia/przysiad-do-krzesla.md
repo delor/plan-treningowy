@@ -19,4 +19,4 @@ Przysiad do krzesła wzmacnia nogi i pomaga ćwiczyć bezpieczny ruch siadania o
 
 Wykonaj płytszy ruch i tylko zbliż biodra do krzesła albo usiądź na nim na chwilę, po czym wstań bez pośpiechu.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

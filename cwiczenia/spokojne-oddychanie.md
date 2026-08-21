@@ -19,4 +19,4 @@ Spokojne oddychanie pomaga wyciszyć organizm po ruchu.
 
 Oddychaj w swoim naturalnym rytmie, skupiając się tylko na rozluźnieniu barków.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

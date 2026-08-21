@@ -19,4 +19,4 @@ Spokojny przysiad rozgrzewa nogi, biodra i tułów.
 
 Wykonaj płytszy przysiad albo usiądź lekko na stabilnym krześle i wstań bez pośpiechu.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

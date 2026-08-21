@@ -19,4 +19,4 @@ Płytkie wykroki do tyłu wzmacniają nogi i pomagają ćwiczyć równowagę ora
 
 Przytrzymaj się ściany lub stabilnego krzesła i skróć krok oraz zakres ugięcia kolan.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

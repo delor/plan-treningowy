@@ -19,4 +19,4 @@ Wspięcia na palce wzmacniają łydki i pomagają ćwiczyć równowagę.
 
 Trzymaj stabilne oparcie obiema dłońmi i unoś pięty tylko trochę.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

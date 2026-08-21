@@ -19,4 +19,4 @@ Boczna deska na kolanie wzmacnia bok tułowia, biodra i obręcz barkową.
 
 Unoś biodra tylko na krótką chwilę albo pozostaw je na podłodze i lekko napinaj brzuch.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

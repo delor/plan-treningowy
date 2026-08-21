@@ -19,4 +19,4 @@ Pajacyki rozgrzewają nogi, ramiona i tułów oraz łagodnie przyspieszają odde
 
 Wykonuj pajacyki bez podskoku: odstawiaj na bok raz jedną, raz drugą stopę i jednocześnie unoś ręce.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

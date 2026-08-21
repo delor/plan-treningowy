@@ -19,4 +19,4 @@ Most biodrowy wzmacnia pośladki, tył nóg i mięśnie tułowia.
 
 Unoś biodra niżej albo przytrzymuj górną pozycję krócej.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

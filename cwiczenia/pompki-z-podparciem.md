@@ -19,4 +19,4 @@ Pompki z podparciem wzmacniają klatkę piersiową, ramiona i tułów.
 
 Wykonuj pompki przy ścianie i stań bliżej niej. Obniż podparcie, na przykład ze ściany do stabilnego stołu, dopiero po opanowaniu techniki.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

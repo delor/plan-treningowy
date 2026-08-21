@@ -20,4 +20,4 @@ Delikatne rozciąganie pomaga spokojnie zakończyć trening i rozluźnić pracuj
 
 Zmniejsz zakres ruchu i utrzymuj pozycję krócej, korzystając ze stabilnego oparcia.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

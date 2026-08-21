@@ -19,4 +19,4 @@ Superman wzmacnia mięśnie pleców, pośladków i tylnej części barków.
 
 Unoś osobno same ręce albo same nogi, ewentualnie jedną rękę i przeciwną nogę.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

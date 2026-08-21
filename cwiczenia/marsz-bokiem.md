@@ -19,4 +19,4 @@ Marsz bokiem rozgrzewa nogi i biodra oraz przygotowuje do ruchu w różnych kier
 
 Rób krótsze kroki i wolniejsze zmiany kierunku.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

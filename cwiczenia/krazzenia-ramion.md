@@ -19,4 +19,4 @@ Krążenia ramion przygotowują barki i ręce do dalszych ćwiczeń.
 
 Opuść ręce nieco niżej i wykonuj jeszcze mniejsze kółka, po jednej ręce.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

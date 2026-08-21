@@ -19,4 +19,4 @@ Krążenia bioder łagodnie przygotowują biodra i tułów do ćwiczeń.
 
 Zmniejsz zakres do bardzo małych kółek albo wykonuj łagodne przesunięcia bioder na boki.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

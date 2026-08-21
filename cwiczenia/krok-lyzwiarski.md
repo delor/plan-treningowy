@@ -19,4 +19,4 @@ Krok łyżwiarski bez skakania rozgrzewa nogi i ćwiczy równowagę oraz koordyn
 
 Zmniejsz szerokość kroków, trzymaj tułów bardziej pionowo albo lekko przytrzymaj się stabilnego krzesła.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

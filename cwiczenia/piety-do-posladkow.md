@@ -19,4 +19,4 @@ Naprzemienne zbliżanie pięt do pośladków rozgrzewa nogi, szczególnie ich ty
 
 Zginaj nogi mniej i wykonuj wolny marsz, lekko unosząc pięty za sobą.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

@@ -19,4 +19,4 @@ Pompki na kolanach wzmacniają klatkę piersiową, ramiona i tułów.
 
 Wykonuj pompki przy ścianie albo stabilnym stole, zachowując prostą linię ciała.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

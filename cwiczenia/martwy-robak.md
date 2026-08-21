@@ -19,4 +19,4 @@ Martwy robak wzmacnia brzuch i uczy kontrolować tułów podczas ruchu rąk i n�
 
 Poruszaj osobno tylko jedną ręką albo dotykaj podłogi samą piętą, pozostawiając kolano ugięte.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

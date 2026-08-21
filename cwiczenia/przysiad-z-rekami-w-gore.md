@@ -19,4 +19,4 @@ Przysiad z rękami w górę wzmacnia nogi oraz ćwiczy ruchomość barków i kon
 
 Wykonaj płytszy przysiad, a ręce unoś tylko do wysokości barków albo oprzyj dłonie na biodrach.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

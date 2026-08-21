@@ -19,4 +19,4 @@ Spokojny marsz pomaga stopniowo obniżyć tempo po treningu i uspokoić oddech.
 
 Maszeruj bardzo wolno albo wykonuj łagodne przenoszenie ciężaru z nogi na nogę.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

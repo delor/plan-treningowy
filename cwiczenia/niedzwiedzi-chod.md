@@ -19,4 +19,4 @@ Niedźwiedzi chód rozgrzewa całe ciało oraz ćwiczy siłę, koordynację i ko
 
 Pozostaw kolana na podłodze i poruszaj się powoli na czworakach albo wykonuj krótsze odcinki.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

@@ -19,4 +19,4 @@ Powolna wspinaczka górska wzmacnia ramiona, brzuch i nogi oraz ćwiczy stabiln�
 
 Oprzyj dłonie o ścianę lub stabilny stół i powoli unoś na zmianę kolana bez pochylania się za nisko.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

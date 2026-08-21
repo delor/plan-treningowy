@@ -19,4 +19,4 @@ Deska na przedramionach wzmacnia brzuch, plecy i obręcz barkową.
 
 Oprzyj kolana na podłodze i utrzymuj prostą linię od głowy do kolan albo skróć czas ćwiczenia.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

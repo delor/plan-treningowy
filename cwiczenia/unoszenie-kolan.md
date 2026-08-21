@@ -19,4 +19,4 @@ Naprzemienne unoszenie kolan rozgrzewa nogi i pomaga ćwiczyć równowagę.
 
 Unoś kolana niżej albo maszeruj w miejscu, w razie potrzeby trzymając się stabilnego oparcia.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)

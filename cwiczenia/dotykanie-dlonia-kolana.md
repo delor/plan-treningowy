@@ -19,4 +19,4 @@ Naprzemienne dotykanie dłonią kolana rozgrzewa całe ciało i ćwiczy koordyna
 
 Unoś kolana niżej i dotykaj ich dłonią po tej samej stronie albo tylko maszeruj w miejscu.
 
-[Powrót do planu](../plan-treningowy-9-latek.md)
+[Powrót do planu](../plan-treningowy-ojciec-syn.md)
