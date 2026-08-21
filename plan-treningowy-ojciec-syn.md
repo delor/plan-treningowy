@@ -1,9 +1,9 @@
-# Trzy wspólne zestawy treningowe dla 9-latka i rodzica
+# Trzy wspólne zestawy treningowe dla ojca i syna
 
 **Schemat:** A → dzień przerwy → B → dzień przerwy → C → dzień przerwy → powtórzenie.  
 Każdy trening trwa około **20–25 minut**.
 
-Plan jest przeznaczony dla zdrowego 9-latka oraz początkującego, 41-letniego rodzica. Ćwiczycie razem, ale korzystacie z osobnych wartości w tabelach. Ćwiczenia wykonujcie spokojnie, bez rywalizacji i ćwiczenia „do upadku”.
+Plan jest przeznaczony dla ojca i syna. Ćwiczycie razem, ale korzystacie z osobnych wartości w tabelach. Ćwiczenia wykonujcie spokojnie, bez rywalizacji i ćwiczenia „do upadku”.
 
 **Intensywność rodzica:** około **4–6/10** — oddech może przyspieszyć, ale nadal powinno dać się wypowiedzieć pełne zdanie. Jeśli nie, zwolnij, wybierz łatwiejszy wariant albo wydłuż przerwę.
 
