@@ -2,8 +2,8 @@
 
 ## Zakres projektu
 
-- Projekt zawiera plany ćwiczeń ogólnorozwojowych dla zdrowego 9-latka.
-- Główny dokument: `plan-treningowy-9-latek.md`.
+- Projekt zawiera wspólny plan ćwiczeń ogólnorozwojowych dla zdrowego ojca i syna.
+- Główny dokument: `plan-treningowy-ojciec-syn.md`.
 - Treść należy pisać po polsku, jasno i zrozumiale dla rodzica.
 
 ## Zasady treningowe
